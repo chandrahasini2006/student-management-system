@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Reports</title>
+
+<link rel="stylesheet" href="reports.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<header>
+
+<h1>Student Reports</h1>
+
+<p>Academic and Attendance Performance Report</p>
+
+<a href="dashboard.html" class="dashboard-btn">
+← Back to Dashboard
+</a>
+
+</header>
+
+
+
+<!-- Search Student -->
+
+<div class="card">
+
+<h2>Generate Student Report</h2>
+
+<input 
+type="text"
+id="studentId"
+placeholder="Enter Student ID">
+
+
+<button onclick="generateReport()">
+Generate Report
+</button>
+
+
+</div>
+
+
+
+<!-- Report Output -->
+
+<div id="reportOutput">
+
+
+</div>
+
+
+
+</div>
+
+
+<footer>
+
+<p>
+© 2026 Student Management System
+</p>
+
+</footer>
+
+
+
+<script type="module" src="reports.js"></script>
+
+
+</body>
+
+</html>

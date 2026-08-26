@@ -1,0 +1,307 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Body */
+body {
+
+    background: #f4f7fc;
+    color: #333;
+
+}
+
+
+/* Container */
+.container {
+
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+
+}
+
+
+/* Header */
+header {
+
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 25px;
+
+}
+
+
+header h1 {
+
+    margin-bottom: 10px;
+
+}
+
+
+header p {
+
+    color: #ecf0f1;
+    margin-bottom: 15px;
+
+}
+
+
+/* Dashboard Button */
+
+.dashboard-btn {
+
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+
+}
+
+
+.dashboard-btn:hover {
+
+    background: #2980b9;
+
+}
+
+
+/* Card */
+
+.card {
+
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+
+}
+
+
+.card h2 {
+
+    color: #2c3e50;
+    margin-bottom: 20px;
+
+}
+
+
+/* Input */
+
+input {
+
+    width: 75%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
+
+
+input:focus {
+
+    outline: none;
+    border-color: #3498db;
+
+}
+
+
+/* Button */
+
+button {
+
+    padding: 12px 20px;
+    margin-left: 10px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+
+button:hover {
+
+    background: #219150;
+
+}
+
+
+/* Report Card */
+
+.report-card {
+
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+
+}
+
+
+.report-card h2 {
+
+    color: #2c3e50;
+    margin-bottom: 10px;
+
+}
+
+
+/* Student Information */
+
+.student-info {
+
+    background: #eef5ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+}
+
+
+/* Tables */
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+
+}
+
+
+thead {
+
+    background: #34495e;
+    color:white;
+
+}
+
+
+th,
+td {
+
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+
+}
+
+
+tbody tr:nth-child(even){
+
+    background:#f8f9fa;
+
+}
+
+
+tbody tr:hover {
+
+    background:#eef5ff;
+
+}
+
+
+/* Summary Section */
+
+.summary {
+
+    margin-top: 20px;
+    line-height: 2;
+    font-size: 18px;
+
+}
+
+
+.summary strong {
+
+    color:#2c3e50;
+
+}
+
+
+/* Grade */
+
+.grade {
+
+    color: green;
+    font-weight:bold;
+
+}
+
+
+/* Attendance Status */
+
+.present {
+
+    color:green;
+    font-weight:bold;
+
+}
+
+
+.absent {
+
+    color:red;
+    font-weight:bold;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+
+    input {
+
+        width:100%;
+        margin-bottom:15px;
+
+    }
+
+
+    button {
+
+        width:100%;
+        margin-left:0;
+
+    }
+
+
+    table {
+
+        display:block;
+        overflow-x:auto;
+
+    }
+
+
+}

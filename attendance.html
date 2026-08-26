@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+
+    <link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Attendance Management</h1>
+        <p>Manage student attendance efficiently</p>
+
+        <a href="dashboard.html" class="dashboard-btn">
+            ← Back to Dashboard
+        </a>
+    </header>
+
+    <!-- Attendance Form -->
+    <div class="card">
+
+        <h2>Mark Attendance</h2>
+
+        <form id="attendanceForm">
+
+            <select id="studentSelect" required>
+                <option value="">Select Student</option>
+            </select>
+
+            <select id="status">
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+            </select>
+
+            <button type="submit" class="add-btn">
+                Mark Attendance
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Attendance Summary -->
+    <div class="summary">
+
+        <div class="summary-card">
+            <h2 id="presentCount">0</h2>
+            <p>Present</p>
+        </div>
+
+        <div class="summary-card">
+            <h2 id="absentCount">0</h2>
+            <p>Absent</p>
+        </div>
+
+        <div class="summary-card">
+            <h2 id="totalCount">0</h2>
+            <p>Total Records</p>
+        </div>
+
+    </div>
+
+    <!-- Search -->
+    <div class="card">
+
+        <input
+            type="text"
+            id="searchInput"
+            class="search-box"
+            placeholder="🔍 Search by Student ID or Name"
+        >
+
+    </div>
+
+    <!-- Attendance Table -->
+    <div class="card">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="attendanceTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Student Management System</p>
+</footer>
+
+<script type="module" src="attendance.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header>
+    <h1>Student Management System</h1>
+    <h3 id="welcome"></h3>
+    </header>
+
+    <div class="stats">
+
+    <div class="stat-card">
+        <h2 id="studentCount">0</h2>
+        <p>Total Students</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="attendanceCount">0</h2>
+        <p>Attendance %</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="courseCount">0</h2>
+        <p>Courses</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="facultyCount">0</h2>
+        <p>Faculty</p>
+    </div>
+
+</div>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <a href="students.html">👨‍🎓 Student Management</a>
+        </div>
+
+        <div class="card">
+            <a href="attendance.html">✅ Attendance</a>
+        </div>
+
+        <div class="card">
+            <a href="marks.html">📈 Marks Management</a>
+        </div>
+
+        <div class="card">
+            <a href="reports.html">📂 Reports</a>
+        </div>
+
+        <div class="card">
+             <a href="#" onclick="logout()">🚪 Logout</a>
+        </div>
+
+    </div>
+
+
+    <script type="module" src="dashboard.js"></script>
+
+    <footer>
+    © 2026 Student Management System
+</footer>
+</body>
+</html>

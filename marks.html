@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks Management</title>
+
+    <link rel="stylesheet" href="marks.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Marks Management</h1>
+        <p>Manage students' academic records</p>
+
+        <a href="dashboard.html" class="dashboard-btn">
+            ← Back to Dashboard
+        </a>
+    </header>
+
+    <!-- Add Marks -->
+    <div class="card">
+
+        <h2>Add Marks</h2>
+
+        <form id="marksForm">
+
+            <select id="studentSelect" required>
+            <option value="">Select Student</option>
+            </select>
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                required
+            >
+
+            <input
+                type="number"
+                id="marks"
+                placeholder="Marks"
+                min="0"
+                max="100"
+                required
+            >
+
+            <button
+                type="submit"
+                class="add-btn">
+                Add Marks
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+
+        <div class="summary-card">
+            <h2 id="totalRecords">0</h2>
+            <p>Total Records</p>
+        </div>
+
+        <div class="summary-card">
+            <h2 id="averageMarks">0</h2>
+            <p>Average Marks</p>
+        </div>
+
+        <div class="summary-card">
+            <h2 id="highestMarks">0</h2>
+            <p>Highest Marks</p>
+        </div>
+
+    </div>
+
+    <!-- Search -->
+    <div class="card">
+
+        <input
+            type="text"
+            id="searchInput"
+            class="search-box"
+            placeholder="🔍 Search by Student ID or Name"
+        >
+
+    </div>
+
+    <!-- Marks Table -->
+    <div class="card">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="marksTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Student Management System</p>
+</footer>
+
+<script type="module" src="marks.js"></script>
+
+</body>
+</html>
